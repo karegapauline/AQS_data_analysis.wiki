@@ -1,7 +1,7 @@
 # Mazingira Day and What It Should Mean to Us as Kenyans: The Air Quality and Health Part
-## By Pauline Karega
+### By Pauline Karega
 
-Last Friday, October 10th, Kenya celebrated Mazingira Day. A day usually marked by tree planting — an important tradition — but it should be much more. It should be filled with education on our environmental realities, how we can take better care of our surroundings, spotlight the environmental successes we’ve achieved over the year, and inspire collective responsibility.
+On Friday, October 10th, Kenya celebrated Mazingira Day. A day usually marked by tree planting — an important tradition — but it should be much more. It should be filled with education on our environmental realities, how we can take better care of our surroundings, spotlight the environmental successes we’ve achieved over the year, and inspire collective responsibility.
 
 For us at **AQS-EA**, working daily in air quality, this day should also be about understanding the air we breathe and the impact it has on our health, economy, and future.
 
