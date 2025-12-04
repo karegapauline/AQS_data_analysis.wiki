@@ -7,7 +7,7 @@ Your thoughts help us improve this project, sharpen our analysis, and build a st
 
 Click below to share your feedback:
 
-👉 **[📝 Submit Feedback](.github/ISSUE_TEMPLATE/feedback.md)**
+👉 **[📝 Submit Feedback](AQS_data_analysis/.github/ISSUE_TEMPLATE/feedback.md)**
 
 Thank you for reading and for supporting open environmental knowledge in Kenya, Africa, and beyond.  
 🌍💚
